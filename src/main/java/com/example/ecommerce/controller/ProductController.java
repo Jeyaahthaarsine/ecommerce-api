@@ -23,10 +23,12 @@ public class ProductController {
 	private ProductService productService;
 	
 	@PostMapping
-	public Product addProduct (@RequestBody Product product, @RequestParam Long categoryID, 
-			@RequestParam List<Long> tagIds) {
+	public Product addProduct (@RequestBody Product product
+//			, @RequestParam Long categoryID, 
+//			@RequestParam List<Long> tagIds
+			) {
 		//Now to create a new pr
-		return productService.createProduct(product, categoryID);
+		return productService.createProduct(product, 1L);
 	}
 	
 	@GetMapping

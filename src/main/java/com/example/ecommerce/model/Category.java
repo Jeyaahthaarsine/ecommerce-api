@@ -20,14 +20,14 @@ public class Category {
 	
 	private String name;
 	
-	@OneToMany( cascade=CascadeType.ALL,
-			fetch=FetchType.LAZY) 
-	// To define that this is One To Many relation
-	// The relation name is "category" - from child's perspective
-	// Cascade - 
-	// Fetch = reading exercise - Lazy, Eager
-	@JsonManagedReference // TBC
-	private List<Product> products;
+//	@OneToMany( cascade=CascadeType.ALL,
+//			fetch=FetchType.LAZY) 
+//	// To define that this is One To Many relation
+//	// The relation name is "category" - from child's perspective
+//	// Cascade - 
+//	// Fetch = reading exercise - Lazy, Eager
+//	@JsonManagedReference // TBC
+//	private List<Product> products;
 
 	public Long getId() {
 		return id;
